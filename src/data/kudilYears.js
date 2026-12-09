@@ -118,6 +118,10 @@ export const kudilYears = [
         src: '/images/kudil/2022/kudil-2.jpg',
         alt: 'KPV Kudil 2022 at Kuthiraipanthivilai — illuminated view',
       },
+      {
+        src: '/images/kudil/2022/kudil-3.jpg',
+        alt: 'KPV Kudil 2022 at Kuthiraipanthivilai — nativity crib',
+      },
     ],
     videos: [
       {
