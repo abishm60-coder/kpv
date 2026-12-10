@@ -86,18 +86,6 @@ export const kudilYears = [
     coverImage: '/images/kudil/2021/cover.jpg',
     images: [
       {
-        src: '/images/kudil/2021/kudil-1.jpg',
-        alt: 'KPV Kudil 2021 at Kuthiraipanthivilai — night construction 1',
-      },
-      {
-        src: '/images/kudil/2021/kudil-2.jpg',
-        alt: 'KPV Kudil 2021 at Kuthiraipanthivilai — night construction 2',
-      },
-      {
-        src: '/images/kudil/2021/kudil-3.jpg',
-        alt: 'KPV Kudil 2021 at Kuthiraipanthivilai — scaffolding work',
-      },
-      {
         src: '/images/kudil/2021/kudil-4.jpg',
         alt: 'KPV Kudil 2021 at Kuthiraipanthivilai — daytime view',
       },
@@ -110,10 +98,6 @@ export const kudilYears = [
     folderHint: 'public/images/kudil/2022/',
     coverImage: '/images/kudil/2022/cover.jpg',
     images: [
-      {
-        src: '/images/kudil/2022/kudil-1.jpg',
-        alt: 'KPV Kudil 2022 at Kuthiraipanthivilai — construction view',
-      },
       {
         src: '/images/kudil/2022/kudil-2.jpg',
         alt: 'KPV Kudil 2022 at Kuthiraipanthivilai — illuminated view',
